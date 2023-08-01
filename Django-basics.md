@@ -15,7 +15,6 @@ Allows the creation of HTML dynamically (using templates)
     - Model: the tools we use to work with data and databases
     - Template: provide a designer-friendly plain-text templating system
     - View: retrieves the data from the databases via the model. AKA, the view presents the model to the client as an HTTP response
-- **URL Routing ![URLRouting.png](/.attachments/URLRouting-2b9c8427-ccf9-4b52-8ad3-2ca72cbdb923.png)**
 ---
 # Django project structure
 
