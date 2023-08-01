@@ -3,14 +3,14 @@
 This project was built using the Django framework. This project is an interactive website for managing one's collections of things related to various hobbies, as well as API and Data Scraped content for those hobbies.
 
 
-#Before your Sprint Planning Session
+## Before your Sprint Planning Session
 - Please read [Step One](https://docs.google.com/document/d/144kD40TogedXC_IO6YjhrOlXa_Ar_3JzhOjyk3KuCEc/edit?usp=sharing) and [Step Two](https://docs.google.com/document/d/1Cj-kmw7ppEWJT3V0pXJYF1Oqz-Ilg7Bl9W5ZNuatNzs/edit?usp=sharing)
 - Follow the steps in [Setting Up the Project](/Setting-Up-the-Project) 
 - Read through the rest of the wiki but do not start on any stories
 
 ---
 
-#Live Project Contacts:
+## Live Project Contacts:
 
 Live Project Instructors are available from 10 AM - 6:30 PM PST, Mon - Fri.
 
@@ -23,17 +23,14 @@ Live Project Instructors are available from 10 AM - 6:30 PM PST, Mon - Fri.
 - Daily Stand-ups (11:00 am PST). These are **Required**, you must attend **8/10** stand-ups during your two-week sprint. If you cannot make it to stand-up or missed that day's meeting, please email or message your Instructor with your answers for the stand-up.
 - Stand-ups are in the **Standup** voice channel on [Discord](https://discord.gg/sQYfD5UV)
 
-![standup.PNG](/.attachments/standup-989b9cd8-6126-4fe2-9f70-cbdf5165ffae.PNG)
-
 **Project Sprint Planning:**
 - Will be held in the Python Meeting Room voice channel in [Discord](https://discord.gg/sQYfD5UV)
 - Sprint Planning on the first Monday of your sprint (12:00 pm PST) **Required**
 - Used for Team Meetings and screen share sessions
 
-
 ---
 
-# Live Project Requirements
+## Live Project Requirements
 - **Stories:**
 There are 10 predetermined stories in total for you to complete, but you must complete stories 1 through 4 to pass the Live Project.  Keep in mind 4 stories are the bare minimum. The more you get done, the more impressive your app will be on your portfolio! Remember to reach out if you get stuck for too long!
 - **Daily Update Email:** 
@@ -61,7 +58,7 @@ In your essay, you should answer the following questions:
   - How can you apply what you've learned on the Live Project to your career as a software developer?
 
 ---
-# Branch Naming Conventions
+## Branch Naming Conventions
 For the sake of readability we have a naming convention to use for all your branches
 
 Branch Naming Format:
