@@ -19,18 +19,6 @@ Live Project Instructors are available from 10 AM - 6:30 PM PST, Mon - Fri.
 - Alex: [liveprojectinstructor@learncodinganywhere.com]()
 - Wes: [liveprojectinstructor@learncodinganywhere.com]()
 
-
-**Discord:**
-- [Link to Discord Server](https://discord.gg/XKD5sthURK) 
-- Used for team communication, collaborative conversations, and screen shares
-- The best way to get ahold of instructors
-- When joining Discord, you'll start on the #welcome channel. Navigate to the #roles channel to select your Live Project. ***Make sure to select your role before going forward as you will NOT have access to the rest of the server without it.***
-
-![roles.PNG](/.attachments/roles-240f2ecb-fd7e-4855-9a8d-f36114de7828.PNG)
-
-![pythonRoleSelect.png](/.attachments/pythonRoleSelect-3da41631-cbaf-460a-ac6b-4ea99edc9850.png)
-
-
 **Daily Stand-Up:**
 - Daily Stand-ups (11:00 am PST). These are **Required**, you must attend **8/10** stand-ups during your two-week sprint. If you cannot make it to stand-up or missed that day's meeting, please email or message your Instructor with your answers for the stand-up.
 - Stand-ups are in the **Standup** voice channel on [Discord](https://discord.gg/sQYfD5UV)
